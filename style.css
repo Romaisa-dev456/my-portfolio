@@ -1,0 +1,146 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+/* Header */
+
+header{
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);
+    color:white;
+    text-align:center;
+    padding:90px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+    opacity:.9;
+}
+
+/* Sections */
+
+section{
+    padding:70px 0;
+}
+
+section h2{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:40px;
+    color:#4f46e5;
+}
+
+/* About */
+
+.about-section p{
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+    font-size:18px;
+}
+
+/* Projects */
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 35px rgba(0,0,0,.15);
+}
+
+.project-card h3{
+    color:#4f46e5;
+    margin-bottom:15px;
+}
+
+.project-card p{
+    margin-bottom:20px;
+}
+
+/* Button */
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#4f46e5;
+    color:white;
+    padding:12px 24px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#7c3aed;
+    transform:scale(1.05);
+}
+
+/* Footer */
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+/* Animation */
+
+.project-card{
+    opacity:0;
+    transform:translateY(40px);
+}
+
+.project-card.show{
+    opacity:1;
+    transform:translateY(0);
+    transition:.8s;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:2.3rem;
+}
+
+section h2{
+    font-size:1.8rem;
+}
+
+}
